@@ -51,7 +51,7 @@
     const accountMoney = document.querySelectorAll("[data-money]");
     if (accountMoney[0]) accountMoney[0].textContent = displayAmount(state.balance);
     if (accountMoney[1]) accountMoney[1].textContent = displayAmount(state.savings);
-    $("toggleBalance").innerHTML = (state.hidden ? "◎ <span>Show</span>" : "◉ <span>Hide</span>");
+    $("toggleBalance").innerHTML = (state.hidden ? '<svg class="svg-icon" aria-hidden="true"><use href="#i-eye-off"></use></svg> <span>Show</span>' : '<svg class="svg-icon" aria-hidden="true"><use href="#i-eye"></use></svg> <span>Hide</span>');
     $("toggleBalance").setAttribute("aria-label", state.hidden ? "Show balance" : "Hide balance");
     $("settingBalance").classList.toggle("on", !state.hidden);
     $("settingBalance").setAttribute("aria-pressed", String(!state.hidden));
@@ -71,7 +71,7 @@
   function transactionMarkup(item) {
     const incoming = item.type === "income";
     const sign = incoming ? "+" : "−";
-    const icon = incoming ? "↙" : "↗";
+    const icon = incoming ? '<svg class="svg-icon" aria-hidden="true"><use href="#i-arrow-down-left"></use></svg>' : '<svg class="svg-icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg>';
     return '<div class="transaction-row"><div class="transaction-icon ' + item.type + '">' + icon + '</div><div class="transaction-main"><strong>' + escapeHtml(item.name) + '</strong><small>' + escapeHtml(item.detail) + '</small></div><div class="transaction-amount ' + item.type + '">' + sign + money(item.amount) + '</div></div>';
   }
   function renderTransactions() {

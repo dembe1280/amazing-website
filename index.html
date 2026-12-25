@@ -6,13 +6,33 @@
   <meta name="theme-color" content="#102b25">
   <meta name="description" content="PD Digital Banking — a secure-feeling banking experience for demo and learning purposes.">
   <title>PD Digital Banking</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
 <body>
+
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-arrows" viewBox="0 0 24 24"><path d="M7 7h13m-4-4 4 4-4 4M17 17H4m4-4-4 4 4 4"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M4 12 20 4l-5 16-3-7-8-1Zm8 1 8-9"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3 10h18M7 15h3"/></symbol>
+    <symbol id="i-savings" viewBox="0 0 24 24"><path d="M12 3v9l6 3M21 12a9 9 0 1 1-9-9"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.6a8 8 0 0 1-1.7 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.7-1l-1.7.6-1.4-2.4 1.4-1.1a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.6a8 8 0 0 1 1.7-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.7 1l1.7-.6 1.4 2.4-1.4 1.1a8 8 0 0 1 0 2Z"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4.2 1.8c-1.1 1-1.8 1.2-1.8 2.7M12 17h.01"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 2.6-6.4L3 8m0-5v5h5"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="i-statement" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 12h7M9 16h7"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-arrow-down-left" viewBox="0 0 24 24"><path d="M7 7 17 17M7 17h10V7"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="m12 2 1.8 7.2L21 12l-7.2 2.8L12 22l-2.8-7.2L2 12l7.2-2.8z"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="3"/><path d="M8 5v14m8-14v14M4 9h4m8 0h4M4 15h4m8 0h4"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-eye-off" viewBox="0 0 24 24"><path d="m3 3 18 18M10.6 10.6a2 2 0 0 0 2.8 2.8M9.9 5.2A10 10 0 0 1 12 5c6.5 0 10 7 10 7a16 16 0 0 1-3 3.8M6.2 6.2C3.5 8 2 12 2 12s3.5 7 10 7a9 9 0 0 0 3-.5"/></symbol>
+  </svg>
   <div class="demo-strip"><span class="demo-dot"></span> DEMO ENVIRONMENT <span class="strip-divider">•</span> No real money or bank accounts are used</div>
   <div class="app-shell">
     <aside class="sidebar" id="sidebar">
@@ -27,68 +47,68 @@
       </div>
       <nav class="side-nav" aria-label="Main navigation">
         <p class="nav-label">MENU</p>
-        <button class="nav-link active" data-view="overview"><span class="nav-icon">⌂</span>Overview</button>
-        <button class="nav-link" data-view="transactions"><span class="nav-icon">↕</span>Transactions</button>
-        <button class="nav-link" data-view="payments"><span class="nav-icon">⇧</span>Payments</button>
-        <button class="nav-link" data-view="cards"><span class="nav-icon">▰</span>My cards</button>
-        <button class="nav-link" data-view="savings"><span class="nav-icon">◷</span>Savings goals</button>
+        <button class="nav-link active" data-view="overview"><svg class="svg-icon nav-icon" aria-hidden="true"><use href="#i-home"></use></svg>Overview</button>
+        <button class="nav-link" data-view="transactions"><svg class="svg-icon nav-icon" aria-hidden="true"><use href="#i-arrows"></use></svg>Transactions</button>
+        <button class="nav-link" data-view="payments"><svg class="svg-icon nav-icon" aria-hidden="true"><use href="#i-send"></use></svg>Payments</button>
+        <button class="nav-link" data-view="cards"><svg class="svg-icon nav-icon" aria-hidden="true"><use href="#i-card"></use></svg>My cards</button>
+        <button class="nav-link" data-view="savings"><svg class="svg-icon nav-icon" aria-hidden="true"><use href="#i-savings"></use></svg>Savings goals</button>
         <p class="nav-label nav-label-spaced">PREFERENCES</p>
-        <button class="nav-link" data-view="settings"><span class="nav-icon">⚙</span>Settings</button>
+        <button class="nav-link" data-view="settings"><svg class="svg-icon nav-icon" aria-hidden="true"><use href="#i-settings"></use></svg>Settings</button>
       </nav>
       <div class="sidebar-bottom">
-        <div class="help-card"><div class="help-icon">?</div><strong>Need a hand?</strong><p>This is a demo. Explore the features safely.</p><button id="helpBtn">How it works <span>↗</span></button></div>
-        <button class="logout-btn" id="resetBtn"><span>↻</span> Reset demo data</button>
+        <div class="help-card"><div class="help-icon"><svg class="svg-icon" aria-hidden="true"><use href="#i-help"></use></svg></div><strong>Need a hand?</strong><p>This is a demo. Explore the features safely.</p><button id="helpBtn">How it works <svg class="svg-icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></button></div>
+        <button class="logout-btn" id="resetBtn"><svg class="svg-icon" aria-hidden="true"><use href="#i-reset"></use></svg> Reset demo data</button>
         <div class="sidebar-foot">PD DIGITAL BANKING <span>VERSION 1.0</span></div>
       </div>
     </aside>
 
     <main class="main-area">
       <header class="topbar">
-        <button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button>
+        <button class="mobile-menu" id="menuBtn" aria-label="Open menu"><svg class="svg-icon" aria-hidden="true"><use href="#i-menu"></use></svg></button>
         <div class="breadcrumb">Your space <span>/</span> <strong id="pageCrumb">Overview</strong></div>
         <div class="top-actions">
-          <span class="secure-label"><span>●</span> Demo session</span>
-          <button class="icon-btn" id="notificationsBtn" aria-label="Notifications">♧<i></i></button>
+          <span class="secure-label"><svg class="svg-icon" aria-hidden="true"><use href="#i-check"></use></svg> Demo session</span>
+          <button class="icon-btn" id="notificationsBtn" aria-label="Notifications"><svg class="svg-icon" aria-hidden="true"><use href="#i-bell"></use></svg><i></i></button>
           <div class="top-avatar">DV</div>
         </div>
       </header>
 
       <div class="content-wrap">
         <section class="welcome-row">
-          <div><p class="eyebrow" id="todayLabel">YOUR MONEY, YOUR WAY</p><h1 id="pageTitle">Good day, Dembe <span>✦</span></h1><p class="subheading" id="pageSubtitle">Here’s what’s happening with your money today.</p></div>
-          <button class="primary-btn" id="quickTransfer"><span>＋</span> Make a transfer</button>
+          <div><p class="eyebrow" id="todayLabel">YOUR MONEY, YOUR WAY</p><h1 id="pageTitle">Good day, Dembe</h1><p class="subheading" id="pageSubtitle">Here’s what’s happening with your money today.</p></div>
+          <button class="primary-btn" id="quickTransfer"><svg class="svg-icon" aria-hidden="true"><use href="#i-send"></use></svg> Make a transfer</button>
         </section>
 
         <section class="view-panel" id="overviewView">
           <div class="overview-grid">
             <article class="balance-card">
-              <div class="balance-card-top"><span class="card-kicker">TOTAL ACCOUNT BALANCE</span><button class="visibility-btn" id="toggleBalance" aria-label="Hide balance">◉ <span>Hide</span></button></div>
+              <div class="balance-card-top"><span class="card-kicker">TOTAL ACCOUNT BALANCE</span><button class="visibility-btn" id="toggleBalance" aria-label="Hide balance"><svg class="svg-icon" aria-hidden="true"><use href="#i-eye"></use></svg> <span>Hide</span></button></div>
               <div class="balance-amount" id="mainBalance">R 24,850<span class="cents">.75</span></div>
-              <div class="balance-change"><span>↗</span> Your demo balance is ready</div>
+              <div class="balance-change"><svg class="svg-icon" aria-hidden="true"><use href="#i-check"></use></svg> Your demo balance is ready</div>
               <div class="balance-card-bottom"><div><small>ACCOUNT HOLDER</small><strong>Dembe Vusani</strong></div><div><small>ACCOUNT NUMBER</small><strong>•••• •••• 4821</strong></div><div class="balance-chip">PD EVERYDAY</div></div>
               <div class="card-watermark">PD</div>
             </article>
             <article class="quick-card">
-              <div class="section-heading"><div><span class="eyebrow">SHORTCUTS</span><h2>Quick actions</h2></div><span class="soft-icon">✦</span></div>
+              <div class="section-heading"><div><span class="eyebrow">SHORTCUTS</span><h2>Quick actions</h2></div><span class="soft-icon"><svg class="svg-icon" aria-hidden="true"><use href="#i-sparkle"></use></svg></span></div>
               <div class="quick-actions">
-                <button class="quick-action" data-action="transfer"><span class="action-icon purple">↗</span><strong>Transfer</strong><small>Send money</small></button>
-                <button class="quick-action" data-action="beneficiary"><span class="action-icon orange">♙</span><strong>Beneficiary</strong><small>Manage people</small></button>
-                <button class="quick-action" data-action="statements"><span class="action-icon blue">▤</span><strong>Statements</strong><small>View activity</small></button>
-                <button class="quick-action" data-action="savings"><span class="action-icon green">◷</span><strong>Save</strong><small>Reach a goal</small></button>
+                <button class="quick-action" data-action="transfer"><span class="action-icon purple"><svg class="svg-icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></span><strong>Transfer</strong><small>Send money</small></button>
+                <button class="quick-action" data-action="beneficiary"><span class="action-icon orange"><svg class="svg-icon" aria-hidden="true"><use href="#i-user"></use></svg></span><strong>Beneficiary</strong><small>Manage people</small></button>
+                <button class="quick-action" data-action="statements"><span class="action-icon blue"><svg class="svg-icon" aria-hidden="true"><use href="#i-statement"></use></svg></span><strong>Statements</strong><small>View activity</small></button>
+                <button class="quick-action" data-action="savings"><span class="action-icon green"><svg class="svg-icon" aria-hidden="true"><use href="#i-savings"></use></svg></span><strong>Save</strong><small>Reach a goal</small></button>
               </div>
             </article>
           </div>
 
-          <div class="section-heading section-heading-gap"><div><span class="eyebrow">AT A GLANCE</span><h2>Your accounts</h2></div><button class="text-btn" data-go="cards">View details <span>→</span></button></div>
+          <div class="section-heading section-heading-gap"><div><span class="eyebrow">AT A GLANCE</span><h2>Your accounts</h2></div><button class="text-btn" data-go="cards">View details <span>${svg("arrow-up-right")}</span></button></div>
           <div class="account-grid">
-            <article class="account-card"><div class="account-icon current">▤</div><div class="account-title"><strong>Everyday account</strong><span class="status-pill">ACTIVE</span></div><p>Available balance</p><h3 data-money="24850.75">R 24,850.75</h3><small>•••• 4821</small></article>
-            <article class="account-card"><div class="account-icon savings">◷</div><div class="account-title"><strong>Goal saver</strong><span class="status-pill status-soft">SAVING</span></div><p>Current savings</p><h3 data-money="5200">R 5,200.00</h3><small>•••• 9016</small></article>
-            <article class="account-card add-account" id="addAccount"><span class="add-circle">＋</span><strong>Explore accounts</strong><p>See what else you can do</p></article>
+            <article class="account-card"><div class="account-icon current"><svg class="svg-icon" aria-hidden="true"><use href="#i-statement"></use></svg></div><div class="account-title"><strong>Everyday account</strong><span class="status-pill">ACTIVE</span></div><p>Available balance</p><h3 data-money="24850.75">R 24,850.75</h3><small>•••• 4821</small></article>
+            <article class="account-card"><div class="account-icon savings"><svg class="svg-icon" aria-hidden="true"><use href="#i-savings"></use></svg></div><div class="account-title"><strong>Goal saver</strong><span class="status-pill status-soft">SAVING</span></div><p>Current savings</p><h3 data-money="5200">R 5,200.00</h3><small>•••• 9016</small></article>
+            <article class="account-card add-account" id="addAccount"><span class="add-circle"><svg class="svg-icon" aria-hidden="true"><use href="#i-plus"></use></svg></span><strong>Explore accounts</strong><p>See what else you can do</p></article>
           </div>
 
           <div class="lower-grid">
-            <article class="panel transactions-panel"><div class="section-heading"><div><span class="eyebrow">YOUR LATEST ACTIVITY</span><h2>Recent transactions</h2></div><button class="text-btn" data-go="transactions">See all <span>→</span></button></div><div class="transaction-list" id="recentTransactions"></div></article>
-            <article class="panel goal-panel"><div class="section-heading"><div><span class="eyebrow">KEEP IT GOING</span><h2>Your savings goal</h2></div><span class="goal-emoji">✧</span></div><div class="goal-visual"><div class="goal-circle"><div><strong id="goalPercent">52%</strong><small>completed</small></div></div><div class="goal-info"><strong>New laptop</strong><p>One step closer to your goal.</p><strong class="goal-total" id="goalTotal">R 5,200 <small>/ R 10,000</small></strong></div></div><div class="progress-track"><span id="goalProgress" style="width:52%"></span></div><button class="outline-btn full-btn" data-go="savings">Manage savings goal</button></article>
+            <article class="panel transactions-panel"><div class="section-heading"><div><span class="eyebrow">YOUR LATEST ACTIVITY</span><h2>Recent transactions</h2></div><button class="text-btn" data-go="transactions">See all <span>${svg("arrow-up-right")}</span></button></div><div class="transaction-list" id="recentTransactions"></div></article>
+            <article class="panel goal-panel"><div class="section-heading"><div><span class="eyebrow">KEEP IT GOING</span><h2>Your savings goal</h2></div><span class="goal-emoji"><svg class="svg-icon" aria-hidden="true"><use href="#i-sparkle"></use></svg></span></div><div class="goal-visual"><div class="goal-circle"><div><strong id="goalPercent">52%</strong><small>completed</small></div></div><div class="goal-info"><strong>New laptop</strong><p>One step closer to your goal.</p><strong class="goal-total" id="goalTotal">R 5,200 <small>/ R 10,000</small></strong></div></div><div class="progress-track"><span id="goalProgress" style="width:52%"></span></div><button class="outline-btn full-btn" data-go="savings">Manage savings goal</button></article>
           </div>
         </section>
 
@@ -97,15 +117,15 @@
         </section>
 
         <section class="view-panel hidden" id="paymentsView">
-          <div class="payments-grid"><article class="panel payment-panel"><span class="eyebrow">SEND MONEY</span><h2>Make a transfer</h2><p class="panel-copy">Move demo funds between your sample account and a saved beneficiary.</p><form id="transferForm"><label for="recipient">Send to</label><select id="recipient" required><option value="">Choose a beneficiary</option><option value="Lerato Mokoena">Lerato Mokoena · •• 1192</option><option value="Thabo Nkosi">Thabo Nkosi · •• 8034</option><option value="My savings">My Goal Saver · •• 9016</option></select><label for="amount">Amount (ZAR)</label><div class="amount-input"><span>R</span><input id="amount" type="number" min="1" max="24850.75" step="0.01" placeholder="0.00" required></div><label for="reference">Payment reference</label><input id="reference" maxlength="40" placeholder="e.g. Lunch"><button class="primary-btn full-btn" type="submit">Review transfer <span>→</span></button><p class="form-note">Transfers are simulated and do not move real money.</p></form></article><article class="panel beneficiary-panel"><div class="section-heading"><div><span class="eyebrow">SAVED DETAILS</span><h2>Beneficiaries</h2></div><button class="text-btn" id="addBeneficiary">＋ Add new</button></div><div id="beneficiaryList" class="beneficiary-list"></div></article></div>
+          <div class="payments-grid"><article class="panel payment-panel"><span class="eyebrow">SEND MONEY</span><h2>Make a transfer</h2><p class="panel-copy">Move demo funds between your sample account and a saved beneficiary.</p><form id="transferForm"><label for="recipient">Send to</label><select id="recipient" required><option value="">Choose a beneficiary</option><option value="Lerato Mokoena">Lerato Mokoena · •• 1192</option><option value="Thabo Nkosi">Thabo Nkosi · •• 8034</option><option value="My savings">My Goal Saver · •• 9016</option></select><label for="amount">Amount (ZAR)</label><div class="amount-input"><span>R</span><input id="amount" type="number" min="1" max="24850.75" step="0.01" placeholder="0.00" required></div><label for="reference">Payment reference</label><input id="reference" maxlength="40" placeholder="e.g. Lunch"><button class="primary-btn full-btn" type="submit">Review transfer <span>${svg("arrow-up-right")}</span></button><p class="form-note">Transfers are simulated and do not move real money.</p></form></article><article class="panel beneficiary-panel"><div class="section-heading"><div><span class="eyebrow">SAVED DETAILS</span><h2>Beneficiaries</h2></div><button class="text-btn" id="addBeneficiary"><svg class="svg-icon" aria-hidden="true"><use href="#i-plus"></use></svg> Add new</button></div><div id="beneficiaryList" class="beneficiary-list"></div></article></div>
         </section>
 
         <section class="view-panel hidden" id="cardsView">
-          <div class="cards-layout"><article class="panel bank-card-panel"><span class="eyebrow">YOUR PD CARD</span><h2>Everyday virtual card</h2><div class="virtual-card"><div class="virtual-card-top"><span class="brand-mark light">PD<span>.</span></span><span class="card-type">DEMO CARD</span></div><div class="chip">▦</div><div class="card-number">•••• &nbsp; •••• &nbsp; •••• &nbsp; 4821</div><div class="virtual-card-bottom"><div><small>CARD HOLDER</small><strong>DEMBE VUSANI</strong></div><div><small>EXPIRES</small><strong>12/29</strong></div><strong class="visa-word">PD</strong></div></div><div class="card-controls"><div><strong>Card status</strong><p id="cardStatusText">Your demo card is active.</p></div><button class="toggle-switch on" id="freezeCard" aria-pressed="false"><span></span></button></div></article><article class="panel"><span class="eyebrow">CARD INFORMATION</span><h2>Card details</h2><div class="detail-row"><span>Card type</span><strong>Virtual demo card</strong></div><div class="detail-row"><span>Linked account</span><strong>Everyday •• 4821</strong></div><div class="detail-row"><span>Online purchases</span><strong class="green-text">Enabled (demo)</strong></div><div class="detail-row"><span>Cash withdrawals</span><strong>Not available</strong></div><p class="form-note">This is a visual demonstration only. No card number or payment network exists.</p></article></div>
+          <div class="cards-layout"><article class="panel bank-card-panel"><span class="eyebrow">YOUR PD CARD</span><h2>Everyday virtual card</h2><div class="virtual-card"><div class="virtual-card-top"><span class="brand-mark light">PD<span>.</span></span><span class="card-type">DEMO CARD</span></div><div class="chip"><svg class="svg-icon" aria-hidden="true"><use href="#i-chip"></use></svg></div><div class="card-number">•••• &nbsp; •••• &nbsp; •••• &nbsp; 4821</div><div class="virtual-card-bottom"><div><small>CARD HOLDER</small><strong>DEMBE VUSANI</strong></div><div><small>EXPIRES</small><strong>12/29</strong></div><strong class="visa-word">PD</strong></div></div><div class="card-controls"><div><strong>Card status</strong><p id="cardStatusText">Your demo card is active.</p></div><button class="toggle-switch on" id="freezeCard" aria-pressed="false"><span></span></button></div></article><article class="panel"><span class="eyebrow">CARD INFORMATION</span><h2>Card details</h2><div class="detail-row"><span>Card type</span><strong>Virtual demo card</strong></div><div class="detail-row"><span>Linked account</span><strong>Everyday •• 4821</strong></div><div class="detail-row"><span>Online purchases</span><strong class="green-text">Enabled (demo)</strong></div><div class="detail-row"><span>Cash withdrawals</span><strong>Not available</strong></div><p class="form-note">This is a visual demonstration only. No card number or payment network exists.</p></article></div>
         </section>
 
         <section class="view-panel hidden" id="savingsView">
-          <div class="savings-layout"><article class="panel savings-main"><span class="eyebrow">YOUR FUTURE PLANS</span><h2>Make room for your goals.</h2><p class="panel-copy">Small steps can add up. Track a savings target using demo funds.</p><div class="savings-big"><div class="goal-circle large"><div><strong id="savingsPercent">52%</strong><small>of your goal</small></div></div><div><span class="eyebrow">NEW LAPTOP</span><h3 id="savingsAmount">R 5,200.00</h3><p>Target: R 10,000.00</p></div></div><div class="progress-track"><span id="savingsProgress" style="width:52%"></span></div><div class="detail-row"><span>Saved so far</span><strong>R 5,200.00</strong></div><div class="detail-row"><span>Still to go</span><strong>R 4,800.00</strong></div><button class="primary-btn" id="addSavings">＋ Add R 500 to goal</button></article><article class="panel tip-panel"><div class="tip-icon">✦</div><h2>Progress looks good.</h2><p>You've reached more than half of your demo savings goal. Keep building the habit, one step at a time.</p><span class="tip-tag">A LITTLE PROGRESS ADDS UP</span></article></div>
+          <div class="savings-layout"><article class="panel savings-main"><span class="eyebrow">YOUR FUTURE PLANS</span><h2>Make room for your goals.</h2><p class="panel-copy">Small steps can add up. Track a savings target using demo funds.</p><div class="savings-big"><div class="goal-circle large"><div><strong id="savingsPercent">52%</strong><small>of your goal</small></div></div><div><span class="eyebrow">NEW LAPTOP</span><h3 id="savingsAmount">R 5,200.00</h3><p>Target: R 10,000.00</p></div></div><div class="progress-track"><span id="savingsProgress" style="width:52%"></span></div><div class="detail-row"><span>Saved so far</span><strong>R 5,200.00</strong></div><div class="detail-row"><span>Still to go</span><strong>R 4,800.00</strong></div><button class="primary-btn" id="addSavings"><svg class="svg-icon" aria-hidden="true"><use href="#i-plus"></use></svg> Add R 500 to goal</button></article><article class="panel tip-panel"><div class="tip-icon"><svg class="svg-icon" aria-hidden="true"><use href="#i-sparkle"></use></svg></div><h2>Progress looks good.</h2><p>You've reached more than half of your demo savings goal. Keep building the habit, one step at a time.</p><span class="tip-tag">A LITTLE PROGRESS ADDS UP</span></article></div>
         </section>
 
         <section class="view-panel hidden" id="settingsView">
@@ -116,7 +136,7 @@
     </main>
   </div>
 
-  <div class="modal-backdrop hidden" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><button class="modal-close" id="modalClose" aria-label="Close">×</button><div class="modal-symbol" id="modalSymbol">✦</div><h2 id="modalTitle">Confirm transfer</h2><p id="modalText">Review your demo transfer details.</p><div id="modalDetails" class="modal-details"></div><div class="modal-actions"><button class="outline-btn" id="modalCancel">Cancel</button><button class="primary-btn" id="modalConfirm">Confirm demo transfer</button></div></div></div>
+  <div class="modal-backdrop hidden" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><button class="modal-close" id="modalClose" aria-label="Close"><svg class="svg-icon" aria-hidden="true"><use href="#i-close"></use></svg></button><div class="modal-symbol" id="modalSymbol"><svg class="svg-icon" aria-hidden="true"><use href="#i-check"></use></svg></div><h2 id="modalTitle">Confirm transfer</h2><p id="modalText">Review your demo transfer details.</p><div id="modalDetails" class="modal-details"></div><div class="modal-actions"><button class="outline-btn" id="modalCancel">Cancel</button><button class="primary-btn" id="modalConfirm">Confirm demo transfer</button></div></div></div>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>

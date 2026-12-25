@@ -48,7 +48,9 @@
   function displayAmount(value) { return state.hidden ? "••••••" : money(value); }
   function renderBalance() {
     $("mainBalance").innerHTML = state.hidden ? "••••••••" : 'R ' + Math.floor(state.balance).toLocaleString("en-ZA") + '<span class="cents">.' + String(Math.round((state.balance % 1) * 100)).padStart(2,"0") + "</span>";
-    document.querySelectorAll("[data-money]").forEach(el => el.textContent = displayAmount(Number(el.dataset.money)));
+    const accountMoney = document.querySelectorAll("[data-money]");
+    if (accountMoney[0]) accountMoney[0].textContent = displayAmount(state.balance);
+    if (accountMoney[1]) accountMoney[1].textContent = displayAmount(state.savings);
     $("toggleBalance").innerHTML = (state.hidden ? "◎ <span>Show</span>" : "◉ <span>Hide</span>");
     $("toggleBalance").setAttribute("aria-label", state.hidden ? "Show balance" : "Hide balance");
     $("settingBalance").classList.toggle("on", !state.hidden);
